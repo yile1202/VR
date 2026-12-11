@@ -34,6 +34,12 @@ var APP_DATA = {
           "pitch": 0.3196718761186226,
           "rotation": 6.283185307179586,
           "target": "2-"
+        },
+		{
+          "yaw": 3.0508874420656085,
+          "pitch": 0.24368150755992346,
+          "rotation": 0,
+          "target": "1--"
         }
       ],
       "infoHotspots": [
@@ -84,7 +90,7 @@ var APP_DATA = {
           "yaw": -0.08463301717266347,
           "pitch": 0.5134531809000737,
           "rotation": 0,
-          "target": "2-"
+          "target": "4-"
         }
       ],
       "infoHotspots": [
@@ -187,6 +193,12 @@ var APP_DATA = {
           "pitch": 0.3158437201247093,
           "rotation": 0,
           "target": "4-"
+        },
+		{
+          "yaw": 3.1071097519296433,
+          "pitch": 0.25864378585368186,
+          "rotation": 0,
+          "target": "2-"
         }
       ],
       "infoHotspots": [
@@ -231,7 +243,7 @@ var APP_DATA = {
           "yaw": 2.3588600986572184,
           "pitch": 0.554615173407969,
           "rotation": 2.356194490192345,
-          "target": "0-"
+          "target": "3-takesawa"
         }
       ],
       "infoHotspots": [
